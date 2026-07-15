@@ -1,8 +1,7 @@
 <h1 align="center">Hello, I'm Trisha Godhasara 👋</h1>
 
 - 🔭 I'm currently exploring **Data Analysis and Algorithmic Problem Solving**
-- 🤝 I'm looking to collaborate on **Data Analysis, Algorithmic Thinking & Distributed Systems projects**
-- 💬 Ask me about **Parallel & Distributed Algorithms, Web Dev (MERN), or Data Analysis**
+- 💬 Ask me anything about **Parallel & Distributed Algorithms, Web Dev (MERN), or Data Analysis**
 - 📫 How to reach me: **tgodhasara@gmail.com**
 
 <br>
@@ -36,8 +35,18 @@
 <td align="center"><img src="https://skillicons.dev/icons?i=git" width="48"/><br>Git</td>
 <td align="center"><img src="https://skillicons.dev/icons?i=github" width="48"/><br>GitHub</td>
 <td align="center"><img src="https://skillicons.dev/icons?i=postman" width="48"/><br>Postman</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=cmake" width="48"/><br>CMake</td>
+<td align="center"><img src="https://cdn.simpleicons.org/sfml/white" width="48"/><br>SFML</td>
 </tr>
 </table>
+
+<br>
+
+## 🏆 Achievements & Participation
+
+- 🎯 JEE Mains AIR **7201**
+- 🧩 Solved **600+ questions** on LeetCode
+- 🏦 Participated in **Goldman Sachs Hackathon**
 
 <br>
 
